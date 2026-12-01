@@ -4,25 +4,381 @@
     "file": "publish.yml"
   },
   "packages": [
-    { "repo": "cordis-tavern", "name": "@cordis-tavern/cordis-tavern" },
-    { "repo": "build-tsdown", "name": "@cordis-tavern/build-tsdown" },
-    { "repo": "ct-all-uninstall", "name": "@cordis-tavern/ct-all-uninstall" },
-    { "repo": "ct-client-cordis", "name": "@cordis-tavern/ct-client-cordis" },
-    { "repo": "ct-client-found", "name": "@cordis-tavern/ct-client-found" },
-    { "repo": "ct-event-scope", "name": "@cordis-tavern/ct-event-scope" },
-    { "repo": "ct-frontend-static", "name": "@cordis-tavern/ct-frontend-static" },
-    { "repo": "ct-host-web", "name": "@cordis-tavern/ct-host-web" },
-    { "repo": "ct-index-renderer", "name": "@cordis-tavern/ct-index-renderer" },
-    { "repo": "ct-llm-profile", "name": "@cordis-tavern/ct-llm-profile" },
-    { "repo": "ct-log-router", "name": "@cordis-tavern/ct-log-router" },
-    { "repo": "ct-persist", "name": "@cordis-tavern/ct-persist" },
-    { "repo": "ct-secrets", "name": "@cordis-tavern/ct-secrets" },
-    { "repo": "ct-ui-api", "name": "@cordis-tavern/ct-ui-api" },
-    { "repo": "ct-ui-layout", "name": "@cordis-tavern/ct-ui-layout" },
-    { "repo": "ct-ui-llm", "name": "@cordis-tavern/ct-ui-llm" },
-    { "repo": "ct-ui-renderer", "name": "@cordis-tavern/ct-ui-renderer" },
-    { "repo": "ct-ui-slots", "name": "@cordis-tavern/ct-ui-slots" },
-    { "repo": "ct-ui-theme", "name": "@cordis-tavern/ct-ui-theme" },
-    { "repo": "ct-ui-tools", "name": "@cordis-tavern/ct-ui-tools" }
+    {
+      "repo": "build-tsdown",
+      "name": "@cordis-tavern/build-tsdown"
+    },
+    {
+      "repo": "cordis-tavern",
+      "name": "@cordis-tavern/cordis-tavern"
+    },
+    {
+      "repo": "ct-all-uninstall",
+      "name": "@cordis-tavern/ct-all-uninstall"
+    },
+    {
+      "repo": "ct-auth",
+      "name": "@cordis-tavern/ct-auth"
+    },
+    {
+      "repo": "ct-authors-note",
+      "name": "@cordis-tavern/ct-authors-note"
+    },
+    {
+      "repo": "ct-background",
+      "name": "@cordis-tavern/ct-background"
+    },
+    {
+      "repo": "ct-backup",
+      "name": "@cordis-tavern/ct-backup"
+    },
+    {
+      "repo": "ct-blob",
+      "name": "@cordis-tavern/ct-blob"
+    },
+    {
+      "repo": "ct-bookmark",
+      "name": "@cordis-tavern/ct-bookmark"
+    },
+    {
+      "repo": "ct-character",
+      "name": "@cordis-tavern/ct-character"
+    },
+    {
+      "repo": "ct-chat",
+      "name": "@cordis-tavern/ct-chat"
+    },
+    {
+      "repo": "ct-client-cordis",
+      "name": "@cordis-tavern/ct-client-cordis"
+    },
+    {
+      "repo": "ct-client-found",
+      "name": "@cordis-tavern/ct-client-found"
+    },
+    {
+      "repo": "ct-content-import",
+      "name": "@cordis-tavern/ct-content-import"
+    },
+    {
+      "repo": "ct-data-maid",
+      "name": "@cordis-tavern/ct-data-maid"
+    },
+    {
+      "repo": "ct-databank",
+      "name": "@cordis-tavern/ct-databank"
+    },
+    {
+      "repo": "ct-event-scope",
+      "name": "@cordis-tavern/ct-event-scope"
+    },
+    {
+      "repo": "ct-expressions",
+      "name": "@cordis-tavern/ct-expressions"
+    },
+    {
+      "repo": "ct-frontend-static",
+      "name": "@cordis-tavern/ct-frontend-static"
+    },
+    {
+      "repo": "ct-group-chat",
+      "name": "@cordis-tavern/ct-group-chat"
+    },
+    {
+      "repo": "ct-host-web",
+      "name": "@cordis-tavern/ct-host-web"
+    },
+    {
+      "repo": "ct-image-caption",
+      "name": "@cordis-tavern/ct-image-caption"
+    },
+    {
+      "repo": "ct-image-gen",
+      "name": "@cordis-tavern/ct-image-gen"
+    },
+    {
+      "repo": "ct-index-renderer",
+      "name": "@cordis-tavern/ct-index-renderer"
+    },
+    {
+      "repo": "ct-llm",
+      "name": "@cordis-tavern/ct-llm"
+    },
+    {
+      "repo": "ct-llm-anthropic",
+      "name": "@cordis-tavern/ct-llm-anthropic"
+    },
+    {
+      "repo": "ct-llm-google",
+      "name": "@cordis-tavern/ct-llm-google"
+    },
+    {
+      "repo": "ct-llm-profile",
+      "name": "@cordis-tavern/ct-llm-profile"
+    },
+    {
+      "repo": "ct-llm-textgen",
+      "name": "@cordis-tavern/ct-llm-textgen"
+    },
+    {
+      "repo": "ct-log-router",
+      "name": "@cordis-tavern/ct-log-router"
+    },
+    {
+      "repo": "ct-macro",
+      "name": "@cordis-tavern/ct-macro"
+    },
+    {
+      "repo": "ct-persist",
+      "name": "@cordis-tavern/ct-persist"
+    },
+    {
+      "repo": "ct-persona",
+      "name": "@cordis-tavern/ct-persona"
+    },
+    {
+      "repo": "ct-plugin-manager",
+      "name": "@cordis-tavern/ct-plugin-manager"
+    },
+    {
+      "repo": "ct-prompt",
+      "name": "@cordis-tavern/ct-prompt"
+    },
+    {
+      "repo": "ct-quick-reply",
+      "name": "@cordis-tavern/ct-quick-reply"
+    },
+    {
+      "repo": "ct-reasoning",
+      "name": "@cordis-tavern/ct-reasoning"
+    },
+    {
+      "repo": "ct-regex",
+      "name": "@cordis-tavern/ct-regex"
+    },
+    {
+      "repo": "ct-secrets",
+      "name": "@cordis-tavern/ct-secrets"
+    },
+    {
+      "repo": "ct-stats",
+      "name": "@cordis-tavern/ct-stats"
+    },
+    {
+      "repo": "ct-storage-sqlite",
+      "name": "@cordis-tavern/ct-storage-sqlite"
+    },
+    {
+      "repo": "ct-stscript",
+      "name": "@cordis-tavern/ct-stscript"
+    },
+    {
+      "repo": "ct-summary",
+      "name": "@cordis-tavern/ct-summary"
+    },
+    {
+      "repo": "ct-tags",
+      "name": "@cordis-tavern/ct-tags"
+    },
+    {
+      "repo": "ct-tokenizer",
+      "name": "@cordis-tavern/ct-tokenizer"
+    },
+    {
+      "repo": "ct-tool-calling",
+      "name": "@cordis-tavern/ct-tool-calling"
+    },
+    {
+      "repo": "ct-translate",
+      "name": "@cordis-tavern/ct-translate"
+    },
+    {
+      "repo": "ct-tts",
+      "name": "@cordis-tavern/ct-tts"
+    },
+    {
+      "repo": "ct-ui-api",
+      "name": "@cordis-tavern/ct-ui-api"
+    },
+    {
+      "repo": "ct-ui-auth",
+      "name": "@cordis-tavern/ct-ui-auth"
+    },
+    {
+      "repo": "ct-ui-authors-note",
+      "name": "@cordis-tavern/ct-ui-authors-note"
+    },
+    {
+      "repo": "ct-ui-autocomplete",
+      "name": "@cordis-tavern/ct-ui-autocomplete"
+    },
+    {
+      "repo": "ct-ui-background",
+      "name": "@cordis-tavern/ct-ui-background"
+    },
+    {
+      "repo": "ct-ui-backup",
+      "name": "@cordis-tavern/ct-ui-backup"
+    },
+    {
+      "repo": "ct-ui-bookmark",
+      "name": "@cordis-tavern/ct-ui-bookmark"
+    },
+    {
+      "repo": "ct-ui-character",
+      "name": "@cordis-tavern/ct-ui-character"
+    },
+    {
+      "repo": "ct-ui-chat",
+      "name": "@cordis-tavern/ct-ui-chat"
+    },
+    {
+      "repo": "ct-ui-content-import",
+      "name": "@cordis-tavern/ct-ui-content-import"
+    },
+    {
+      "repo": "ct-ui-data-maid",
+      "name": "@cordis-tavern/ct-ui-data-maid"
+    },
+    {
+      "repo": "ct-ui-databank",
+      "name": "@cordis-tavern/ct-ui-databank"
+    },
+    {
+      "repo": "ct-ui-expressions",
+      "name": "@cordis-tavern/ct-ui-expressions"
+    },
+    {
+      "repo": "ct-ui-group-chat",
+      "name": "@cordis-tavern/ct-ui-group-chat"
+    },
+    {
+      "repo": "ct-ui-hotkeys",
+      "name": "@cordis-tavern/ct-ui-hotkeys"
+    },
+    {
+      "repo": "ct-ui-i18n",
+      "name": "@cordis-tavern/ct-ui-i18n"
+    },
+    {
+      "repo": "ct-ui-image-caption",
+      "name": "@cordis-tavern/ct-ui-image-caption"
+    },
+    {
+      "repo": "ct-ui-image-gen",
+      "name": "@cordis-tavern/ct-ui-image-gen"
+    },
+    {
+      "repo": "ct-ui-inspector",
+      "name": "@cordis-tavern/ct-ui-inspector"
+    },
+    {
+      "repo": "ct-ui-layout",
+      "name": "@cordis-tavern/ct-ui-layout"
+    },
+    {
+      "repo": "ct-ui-llm",
+      "name": "@cordis-tavern/ct-ui-llm"
+    },
+    {
+      "repo": "ct-ui-persona",
+      "name": "@cordis-tavern/ct-ui-persona"
+    },
+    {
+      "repo": "ct-ui-plugin-manager",
+      "name": "@cordis-tavern/ct-ui-plugin-manager"
+    },
+    {
+      "repo": "ct-ui-prompt",
+      "name": "@cordis-tavern/ct-ui-prompt"
+    },
+    {
+      "repo": "ct-ui-quick-reply",
+      "name": "@cordis-tavern/ct-ui-quick-reply"
+    },
+    {
+      "repo": "ct-ui-reasoning",
+      "name": "@cordis-tavern/ct-ui-reasoning"
+    },
+    {
+      "repo": "ct-ui-regex",
+      "name": "@cordis-tavern/ct-ui-regex"
+    },
+    {
+      "repo": "ct-ui-renderer",
+      "name": "@cordis-tavern/ct-ui-renderer"
+    },
+    {
+      "repo": "ct-ui-secrets",
+      "name": "@cordis-tavern/ct-ui-secrets"
+    },
+    {
+      "repo": "ct-ui-settings",
+      "name": "@cordis-tavern/ct-ui-settings"
+    },
+    {
+      "repo": "ct-ui-slots",
+      "name": "@cordis-tavern/ct-ui-slots"
+    },
+    {
+      "repo": "ct-ui-stats",
+      "name": "@cordis-tavern/ct-ui-stats"
+    },
+    {
+      "repo": "ct-ui-stscript",
+      "name": "@cordis-tavern/ct-ui-stscript"
+    },
+    {
+      "repo": "ct-ui-summary",
+      "name": "@cordis-tavern/ct-ui-summary"
+    },
+    {
+      "repo": "ct-ui-tags",
+      "name": "@cordis-tavern/ct-ui-tags"
+    },
+    {
+      "repo": "ct-ui-theme",
+      "name": "@cordis-tavern/ct-ui-theme"
+    },
+    {
+      "repo": "ct-ui-theme-studio",
+      "name": "@cordis-tavern/ct-ui-theme-studio"
+    },
+    {
+      "repo": "ct-ui-tool-calling",
+      "name": "@cordis-tavern/ct-ui-tool-calling"
+    },
+    {
+      "repo": "ct-ui-tools",
+      "name": "@cordis-tavern/ct-ui-tools"
+    },
+    {
+      "repo": "ct-ui-translate",
+      "name": "@cordis-tavern/ct-ui-translate"
+    },
+    {
+      "repo": "ct-ui-tts",
+      "name": "@cordis-tavern/ct-ui-tts"
+    },
+    {
+      "repo": "ct-ui-vector",
+      "name": "@cordis-tavern/ct-ui-vector"
+    },
+    {
+      "repo": "ct-ui-world-info",
+      "name": "@cordis-tavern/ct-ui-world-info"
+    },
+    {
+      "repo": "ct-variables",
+      "name": "@cordis-tavern/ct-variables"
+    },
+    {
+      "repo": "ct-vector",
+      "name": "@cordis-tavern/ct-vector"
+    },
+    {
+      "repo": "ct-world-info",
+      "name": "@cordis-tavern/ct-world-info"
+    }
   ]
 }
